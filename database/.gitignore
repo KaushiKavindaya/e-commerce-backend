@@ -1,0 +1,27 @@
+# Compiled source #
+###################
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/public/build/
+
+# Environment files #
+#####################
+.env
+.env.backup
+.env.production.local
+
+# IDE files #
+###########
+.idea
+.vscode/
+
+# Laravel files #
+#################
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
